@@ -26,7 +26,7 @@ Welcome to the MicroFS wiki!
 
 >  $ git branch -d NewBranchName # delete old branch
 
-***
+
 
 ### Task 1 : Create simple module and register/unregister FS
 
