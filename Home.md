@@ -12,13 +12,13 @@ Welcome to the MicroFS wiki!
 * [Rebase github to correct commit logs](http://stackoverflow.com/questions/495345/how-to-remove-selected-commit-log-entries-from-a-git-repository-while-keeping-th)
 * [Working with the branches for collaboration](https://www.youtube.com/watch?v=zfx1F6X77G4)
 
- `$ git branch NewBranchName # To create a branch`
- `$ git branch # Display all branches`
- `$ git checkout NewBranchName # switch to new branch`
- `$ git push origin NewBranchName # push the branch to github`
- `$ git checkout OldBranchName`
- `$ git merge NewBranchName # merge new with old`
- `$ git branch -d NewBranchName # delete old branch`
+>  `$ git branch NewBranchName # To create a branch`
+>  `$ git branch # Display all branches`
+>  `$ git checkout NewBranchName # switch to new branch`
+>  `$ git push origin NewBranchName # push the branch to github`
+>  `$ git checkout OldBranchName`
+>  `$ git merge NewBranchName # merge new with old`
+>  `$ git branch -d NewBranchName # delete old branch`
 
 ***
 
