@@ -9,6 +9,7 @@ Welcome to the MicroFS wiki!
 # Links for Reference
 ### Kernel development
 * [Debugging methods](https://kernelnewbies.org/KernelHacking-HOWTO/Debugging_Kernel)
+* [Kdump-configuration](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/Kernel_Crash_Dump_Guide/sect-kdump-config-gui.html)
 
 ### Github
 * [How to use github for collaboration](https://www.youtube.com/watch?v=SCZF6I-Rc4I)
