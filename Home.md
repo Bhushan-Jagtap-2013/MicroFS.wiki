@@ -32,3 +32,7 @@ Welcome to the MicroFS wiki!
 
 * [Device driver and kernel module](http://www.tldp.org/LDP/lkmpg/2.6/html/lkmpg.html#AEN121)
 * [Registering the File Systems](http://www.science.unitn.it/~fiorella/guidelinux/tlk/node105.html)
+
+
+### Task 2 : Mounting a file system
+* [Mounting a file system](http://www.science.unitn.it/~fiorella/guidelinux/tlk/node106.html#SECTION001124000000000000000)
