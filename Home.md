@@ -41,3 +41,4 @@ Welcome to the MicroFS wiki!
 
 ### Task 2 : Mounting a file system
 * [Mounting a file system](http://www.science.unitn.it/~fiorella/guidelinux/tlk/node106.html#SECTION001124000000000000000)
+* [Super block operations explanation] (http://www.makelinux.net/books/lkd2/ch12lev1sec5)
