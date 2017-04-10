@@ -43,3 +43,6 @@ Welcome to the MicroFS wiki!
 * [Mounting a file system](http://www.science.unitn.it/~fiorella/guidelinux/tlk/node106.html#SECTION001124000000000000000)
 * [Super block operations explanation] (http://www.makelinux.net/books/lkd2/ch12lev1sec5)
 * [container_of] (http://radek.io/2012/11/10/magical-container_of-macro/)
+
+### Task 3 : Implement Directory lookup to support 'ls' command
+* [ls command explained with systemtap](https://gist.github.com/amitsaha/8169242)
